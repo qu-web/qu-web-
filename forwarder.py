@@ -10,7 +10,7 @@ import socket, sys, threading, time
 PROXY_HOST = "127.0.0.1"
 PROXY_PORT = 18080
 TARGET_HOST = "node.hackhub.get-shell.com"
-TARGET_PORT = 56429
+TARGET_PORT = 63281
 
 def forward(src, dst, name):
     """Bidirectional data forwarding"""

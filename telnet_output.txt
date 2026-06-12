@@ -1,0 +1,6 @@
+Script started on 2026-06-12 15:55:25+00:00 [COMMAND="USER='-f root' telnet -a 127.0.0.1 12345" <not executed on terminal>]
+Trying 127.0.0.1...
+Connected to 127.0.0.1.
+Escape character is '^]'.
+
+Script done on 2026-06-12 15:55:42+00:00 [COMMAND_EXIT_CODE="0"]
